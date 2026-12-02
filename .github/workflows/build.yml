@@ -14,7 +14,7 @@ on:
 jobs:
   build_windows:
     name: Build (Windows)
-    runs-on: ptlm-runner
+    runs-on: ${{ github.repository_owner == 'glacier-modding' && 'ptlm-runner' || 'windows-2022' }}
 
     strategy:
       matrix:
@@ -67,7 +67,7 @@ jobs:
   build_gui:
     name: "Build GUI"
     needs: [build_windows]
-    runs-on: ptlm-runner
+    runs-on: ${{ github.repository_owner == 'glacier-modding' && 'ptlm-runner' || 'windows-2022' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4

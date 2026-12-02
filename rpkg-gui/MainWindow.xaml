@@ -358,6 +358,7 @@
                                 <ComboBoxItem Content="UICB"/>
                                 <ComboBoxItem Content="UICT"/>
                                 <ComboBoxItem Content="VIDB"/>
+                                <ComboBoxItem Content="VOXL"/>
                                 <ComboBoxItem Content="VTXD"/>
                                 <ComboBoxItem Content="WBNK"/>
                                 <ComboBoxItem Content="WSGB"/>
